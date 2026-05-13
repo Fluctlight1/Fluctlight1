@@ -51,22 +51,14 @@
 
 ### Proyectos destacados
 
-#### Detección de fraude con Machine Learning
-Pipeline end-to-end de detección de transacciones fraudulentas: EDA, manejo de desbalance de clases, ingeniería de features, comparativa de modelos (XGBoost, Random Forest, redes neuronales) y métricas sensibles al costo del negocio.
+#### [Fraude](https://github.com/Fluctlight1/Fraude) — Detección de fraude con Machine Learning
+Pipeline end-to-end sobre 500 000 transacciones sintéticas: EDA, manejo de desbalance de clases, ingeniería de features, comparativa de modelos (XGBoost, LightGBM, Random Forest, redes neuronales) y evaluación con métricas sensibles al costo del negocio. Interpretabilidad con SHAP.
 
-#### python-utils — Toolkit personal para Data Science
-Librería modular propia con utilidades reutilizables:
-- **EDA**: análisis de valores faltantes, outliers, resúmenes estadísticos.
-- **Preprocesamiento**: encoders, pipelines, imputación.
-- **Validación**: backtesting, curvas de aprendizaje, métricas, manejo de desbalance.
-- **Diagnóstico**: drift, calibración, sesgo, estabilidad, explicabilidad.
-- **Producción**: A/B testing, monitoreo, modelos costo-sensitivos.
+#### [NeuroDriver](https://github.com/Fluctlight1/NeuroDriver) — Conductor autónomo con NEAT
+Simulación en `pygame` de un coche que aprende a esquivar obstáculos mediante **neuroevolución** (NEAT). 10 sensores radar como entrada, 3 acciones de salida. La red neuronal evoluciona generación tras generación tanto en pesos como en topología.
 
-#### Reinforcement Learning — CarRacing NEAT & LunarLander
-Experimentos con neuroevolución (NEAT) aplicada al entorno CarRacing de Gymnasium y exploración de políticas en LunarLander.
-
-#### Estratificación EcoInformal
-Análisis de estratificación socioeconómica aplicado al sector económico informal.
+#### [EcoInformal-Estratificacion](https://github.com/Fluctlight1/EcoInformal-Estratificacion) — Estratificación del sector económico informal
+Análisis y modelo de estratificación socioeconómica aplicado al sector económico informal.
 
 ---
 
