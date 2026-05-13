@@ -62,23 +62,6 @@ Análisis y modelo de estratificación socioeconómica aplicado al sector econó
 
 ---
 
-### Estadísticas de GitHub
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Fluctlight1&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fluctlight1&layout=compact&langs_count=8&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Fluctlight1&theme=tokyonight" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Fluctlight1&theme=tokyonight&row=1&column=7&margin-w=10" />
-</p>
-
----
-
 ### Contacto
 
 <p>
