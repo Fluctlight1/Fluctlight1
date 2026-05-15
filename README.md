@@ -51,6 +51,9 @@
 
 ### Proyectos destacados
 
+#### [python-utils](https://github.com/Fluctlight1/python-utils) — Toolkit modular para ML supervisado tabular
+Librería propia que cubre el ciclo completo de un proyecto de ML: EDA, preprocesamiento, validación con IC95 bootstrap, optimización bayesiana (Optuna), diagnóstico avanzado (calibración, threshold cost-sensitive, fairness, SHAP, drift, stability), feature selection, tracking de experimentos y monitoreo en producción. 11 módulos, notebooks demo y guía completa.
+
 #### [Fraude](https://github.com/Fluctlight1/Fraude) — Detección de fraude con Machine Learning
 Pipeline end-to-end sobre 500 000 transacciones sintéticas: EDA, manejo de desbalance de clases, ingeniería de features, comparativa de modelos (XGBoost, LightGBM, Random Forest, redes neuronales) y evaluación con métricas sensibles al costo del negocio. Interpretabilidad con SHAP.
 
